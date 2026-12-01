@@ -1,0 +1,18 @@
+{
+  "name": "cumit",
+  "version": "0.1.0",
+  "description": "AI commit messages from OpenCode's free models",
+  "type": "module",
+  "bin": { "cumit": "src/cli.ts" },
+  "scripts": {
+    "build": "bun build --compile --minify src/cli.ts --outfile dist/cumit",
+    "typecheck": "bun check"
+  },
+  "dependencies": {
+    "@opencode-ai/sdk": "^1.19.3"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5"
+  }
+}
